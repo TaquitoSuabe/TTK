@@ -1,6 +1,6 @@
 #!/bin/bash
 # ============================================================
-#  TTK (The Taquito Kit) v0.2.9 - One-Line Installer
+#  TTK (The Taquito Kit) v0.3.0 - One-Line Installer
 # ============================================================
 set -e
 
@@ -163,7 +163,7 @@ EOF
     }
 
     remove_bashrc_banner() {
-        local targets=("/root/.bashrc" "/etc/bash.bashrc")
+        local targets=("/root/.bashrc" "/etc/bash.bashrc" "/etc/bashrc")
         [ -n "$HOME" ] && targets+=("$HOME/.bashrc")
         for f in "${targets[@]}"; do
             if [ -f "$f" ] && grep -q "TTK LOGIN BANNER" "$f"; then

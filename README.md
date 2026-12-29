@@ -1,4 +1,4 @@
-# ttk v0.2.9
+# ttk v0.3.0
 
 ```bash
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/TaquitoSuabe/TTK/main/install.sh)"
