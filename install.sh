@@ -1,6 +1,6 @@
 #!/bin/bash
 # ============================================================
-#  TTK (The Taquito Kit) v0.3.0 - One-Line Installer
+#  TTK (The Taquito Kit) v0.3.1 - One-Line Installer
 # ============================================================
 set -e
 
